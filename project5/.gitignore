@@ -1,0 +1,17 @@
+# Ignore raw datasets, checkpoints, and temporary artifacts
+data/
+project5/data/
+.cache_local/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+__pycache__/
+*.pyc
+.DS_Store
+*.aux
+*.log
+*.out
