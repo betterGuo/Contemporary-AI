@@ -1,0 +1,27 @@
+{
+  "zip_path": "/Users/guoyuhang/Desktop/26年秋季学期/当代人工智能/实验四/10234507018_郭宇航_Seq2Seq.zip",
+  "zip_size_kb": 892.34,
+  "report_pdf_pages": 8,
+  "num_files_in_zip": 18,
+  "files": [
+    "report.pdf",
+    "README.md",
+    "requirements.txt",
+    "code/download_assets.py",
+    "code/plot_figures.py",
+    "code/run_all.py",
+    "code/seq2seq/__init__.py",
+    "code/seq2seq/data.py",
+    "code/seq2seq/decoding.py",
+    "code/seq2seq/diagnostics.py",
+    "code/seq2seq/metrics.py",
+    "code/seq2seq/models/__init__.py",
+    "code/seq2seq/models/factory.py",
+    "code/seq2seq/models/rnn_seq2seq.py",
+    "code/seq2seq/models/transformer.py",
+    "code/seq2seq/train.py",
+    "code/tests/__init__.py",
+    "code/tests/test_seq2seq.py"
+  ],
+  "zero_datasets_and_weights_verified": true
+}

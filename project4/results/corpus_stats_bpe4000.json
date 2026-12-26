@@ -1,0 +1,35 @@
+{
+  "train": {
+    "num_pairs": 29000,
+    "src_word_len_mean": 12.61,
+    "trg_word_len_mean": 13.13,
+    "src_tok_len_mean": 16.11,
+    "trg_tok_len_mean": 15.16,
+    "src_tok_len_max": 62,
+    "trg_tok_len_max": 56,
+    "src_unk_rate_pct": 0.0,
+    "trg_unk_rate_pct": 0.0
+  },
+  "validation": {
+    "num_pairs": 1014,
+    "src_word_len_mean": 12.91,
+    "trg_word_len_mean": 13.27,
+    "src_tok_len_mean": 16.57,
+    "trg_tok_len_mean": 15.22,
+    "src_tok_len_max": 49,
+    "trg_tok_len_max": 47,
+    "src_unk_rate_pct": 0.0,
+    "trg_unk_rate_pct": 0.0
+  },
+  "test": {
+    "num_pairs": 1000,
+    "src_word_len_mean": 12.25,
+    "trg_word_len_mean": 13.08,
+    "src_tok_len_mean": 15.56,
+    "trg_tok_len_mean": 15.0,
+    "src_tok_len_max": 45,
+    "trg_tok_len_max": 39,
+    "src_unk_rate_pct": 0.0,
+    "trg_unk_rate_pct": 0.0
+  }
+}

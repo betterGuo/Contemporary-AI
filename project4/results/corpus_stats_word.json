@@ -1,0 +1,72 @@
+{
+  "word_4000": {
+    "train": {
+      "num_pairs": 29000,
+      "src_word_len_mean": 12.61,
+      "trg_word_len_mean": 13.13,
+      "src_tok_len_mean": 12.61,
+      "trg_tok_len_mean": 13.13,
+      "src_tok_len_max": 45,
+      "trg_tok_len_max": 41,
+      "src_unk_rate_pct": 8.961,
+      "trg_unk_rate_pct": 5.525
+    },
+    "validation": {
+      "num_pairs": 1014,
+      "src_word_len_mean": 12.91,
+      "trg_word_len_mean": 13.27,
+      "src_tok_len_mean": 12.91,
+      "trg_tok_len_mean": 13.27,
+      "src_tok_len_max": 37,
+      "trg_tok_len_max": 32,
+      "src_unk_rate_pct": 9.381,
+      "trg_unk_rate_pct": 5.619
+    },
+    "test": {
+      "num_pairs": 1000,
+      "src_word_len_mean": 12.25,
+      "trg_word_len_mean": 13.08,
+      "src_tok_len_mean": 12.25,
+      "trg_tok_len_mean": 13.08,
+      "src_tok_len_max": 35,
+      "trg_tok_len_max": 33,
+      "src_unk_rate_pct": 9.193,
+      "trg_unk_rate_pct": 5.359
+    }
+  },
+  "word_8000": {
+    "train": {
+      "num_pairs": 29000,
+      "src_word_len_mean": 12.61,
+      "trg_word_len_mean": 13.13,
+      "src_tok_len_mean": 12.61,
+      "trg_tok_len_mean": 13.13,
+      "src_tok_len_max": 45,
+      "trg_tok_len_max": 41,
+      "src_unk_rate_pct": 5.246,
+      "trg_unk_rate_pct": 2.63
+    },
+    "validation": {
+      "num_pairs": 1014,
+      "src_word_len_mean": 12.91,
+      "trg_word_len_mean": 13.27,
+      "src_tok_len_mean": 12.91,
+      "trg_tok_len_mean": 13.27,
+      "src_tok_len_max": 37,
+      "trg_tok_len_max": 32,
+      "src_unk_rate_pct": 6.249,
+      "trg_unk_rate_pct": 3.151
+    },
+    "test": {
+      "num_pairs": 1000,
+      "src_word_len_mean": 12.25,
+      "trg_word_len_mean": 13.08,
+      "src_tok_len_mean": 12.25,
+      "trg_tok_len_mean": 13.08,
+      "src_tok_len_max": 35,
+      "trg_tok_len_max": 33,
+      "src_unk_rate_pct": 5.707,
+      "trg_unk_rate_pct": 2.959
+    }
+  }
+}

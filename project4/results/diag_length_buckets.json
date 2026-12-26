@@ -1,0 +1,294 @@
+{
+  "short_le10": {
+    "label": "≤10 词",
+    "count": 384,
+    "mean_src_words": 8.58,
+    "models": {
+      "m1_vanilla_gru": {
+        "bleu1": 47.82,
+        "bleu2": 31.86,
+        "bleu4": 15.7,
+        "sacrebleu": 15.74,
+        "rouge_l": 46.58,
+        "bertscore_p": 72.8,
+        "bertscore_r": 73.18,
+        "bertscore_f1": 72.94,
+        "bertscore_f1_raw": 0.729352
+      },
+      "m1b_vanilla_lstm": {
+        "bleu1": 31.62,
+        "bleu2": 15.01,
+        "bleu4": 4.58,
+        "sacrebleu": 4.58,
+        "rouge_l": 28.02,
+        "bertscore_p": 64.53,
+        "bertscore_r": 66.77,
+        "bertscore_f1": 65.56,
+        "bertscore_f1_raw": 0.655625
+      },
+      "m2_attn_gru": {
+        "bleu1": 68.95,
+        "bleu2": 55.21,
+        "bleu4": 36.43,
+        "sacrebleu": 36.34,
+        "rouge_l": 68.67,
+        "bertscore_p": 81.99,
+        "bertscore_r": 82.76,
+        "bertscore_f1": 82.32,
+        "bertscore_f1_raw": 0.823193
+      },
+      "m3_transformer_postln": {
+        "bleu1": 70.34,
+        "bleu2": 57.53,
+        "bleu4": 39.09,
+        "sacrebleu": 39.07,
+        "rouge_l": 71.03,
+        "bertscore_p": 84.55,
+        "bertscore_r": 84.49,
+        "bertscore_f1": 84.45,
+        "bertscore_f1_raw": 0.844534
+      },
+      "t2_transformer_modern": {
+        "bleu1": 71.3,
+        "bleu2": 58.93,
+        "bleu4": 40.58,
+        "sacrebleu": 40.58,
+        "rouge_l": 72.56,
+        "bertscore_p": 85.74,
+        "bertscore_r": 85.71,
+        "bertscore_f1": 85.67,
+        "bertscore_f1_raw": 0.85671
+      },
+      "t2_transformer_modern_beam4": {
+        "bleu1": 71.17,
+        "bleu2": 59.18,
+        "bleu4": 41.5,
+        "sacrebleu": 41.53,
+        "rouge_l": 73.7,
+        "bertscore_p": 87.42,
+        "bertscore_r": 86.12,
+        "bertscore_f1": 86.7,
+        "bertscore_f1_raw": 0.867004
+      }
+    }
+  },
+  "med_11_14": {
+    "label": "11–14 词",
+    "count": 375,
+    "mean_src_words": 12.32,
+    "models": {
+      "m1_vanilla_gru": {
+        "bleu1": 45.28,
+        "bleu2": 29.08,
+        "bleu4": 13.54,
+        "sacrebleu": 13.53,
+        "rouge_l": 42.41,
+        "bertscore_p": 70.69,
+        "bertscore_r": 71.3,
+        "bertscore_f1": 70.95,
+        "bertscore_f1_raw": 0.709465
+      },
+      "m1b_vanilla_lstm": {
+        "bleu1": 33.48,
+        "bleu2": 16.78,
+        "bleu4": 5.36,
+        "sacrebleu": 5.36,
+        "rouge_l": 28.85,
+        "bertscore_p": 64.5,
+        "bertscore_r": 65.94,
+        "bertscore_f1": 65.12,
+        "bertscore_f1_raw": 0.651205
+      },
+      "m2_attn_gru": {
+        "bleu1": 66.93,
+        "bleu2": 53.26,
+        "bleu4": 35.25,
+        "sacrebleu": 34.97,
+        "rouge_l": 66.19,
+        "bertscore_p": 80.57,
+        "bertscore_r": 81.79,
+        "bertscore_f1": 81.13,
+        "bertscore_f1_raw": 0.811251
+      },
+      "m3_transformer_postln": {
+        "bleu1": 67.61,
+        "bleu2": 54.01,
+        "bleu4": 35.28,
+        "sacrebleu": 35.21,
+        "rouge_l": 67.32,
+        "bertscore_p": 83.24,
+        "bertscore_r": 82.99,
+        "bertscore_f1": 83.05,
+        "bertscore_f1_raw": 0.830542
+      },
+      "t2_transformer_modern": {
+        "bleu1": 69.21,
+        "bleu2": 56.23,
+        "bleu4": 37.88,
+        "sacrebleu": 37.65,
+        "rouge_l": 69.44,
+        "bertscore_p": 84.13,
+        "bertscore_r": 84.07,
+        "bertscore_f1": 84.04,
+        "bertscore_f1_raw": 0.840446
+      },
+      "t2_transformer_modern_beam4": {
+        "bleu1": 69.48,
+        "bleu2": 56.85,
+        "bleu4": 38.92,
+        "sacrebleu": 38.68,
+        "rouge_l": 70.75,
+        "bertscore_p": 86.48,
+        "bertscore_r": 84.98,
+        "bertscore_f1": 85.67,
+        "bertscore_f1_raw": 0.856746
+      }
+    }
+  },
+  "long_15_18": {
+    "label": "15–18 词",
+    "count": 163,
+    "mean_src_words": 16.13,
+    "models": {
+      "m1_vanilla_gru": {
+        "bleu1": 41.91,
+        "bleu2": 25.29,
+        "bleu4": 11.23,
+        "sacrebleu": 11.24,
+        "rouge_l": 38.61,
+        "bertscore_p": 68.09,
+        "bertscore_r": 69.12,
+        "bertscore_f1": 68.56,
+        "bertscore_f1_raw": 0.685556
+      },
+      "m1b_vanilla_lstm": {
+        "bleu1": 32.49,
+        "bleu2": 16.36,
+        "bleu4": 5.17,
+        "sacrebleu": 5.16,
+        "rouge_l": 27.51,
+        "bertscore_p": 64.04,
+        "bertscore_r": 64.34,
+        "bertscore_f1": 64.11,
+        "bertscore_f1_raw": 0.641055
+      },
+      "m2_attn_gru": {
+        "bleu1": 65.51,
+        "bleu2": 52.48,
+        "bleu4": 35.68,
+        "sacrebleu": 35.34,
+        "rouge_l": 65.03,
+        "bertscore_p": 79.11,
+        "bertscore_r": 80.49,
+        "bertscore_f1": 79.74,
+        "bertscore_f1_raw": 0.797447
+      },
+      "m3_transformer_postln": {
+        "bleu1": 64.86,
+        "bleu2": 51.95,
+        "bleu4": 35.18,
+        "sacrebleu": 34.94,
+        "rouge_l": 65.45,
+        "bertscore_p": 81.61,
+        "bertscore_r": 80.75,
+        "bertscore_f1": 81.11,
+        "bertscore_f1_raw": 0.811096
+      },
+      "t2_transformer_modern": {
+        "bleu1": 68.11,
+        "bleu2": 55.73,
+        "bleu4": 39.66,
+        "sacrebleu": 39.19,
+        "rouge_l": 68.08,
+        "bertscore_p": 82.6,
+        "bertscore_r": 82.43,
+        "bertscore_f1": 82.45,
+        "bertscore_f1_raw": 0.824526
+      },
+      "t2_transformer_modern_beam4": {
+        "bleu1": 67.67,
+        "bleu2": 56.0,
+        "bleu4": 40.55,
+        "sacrebleu": 40.32,
+        "rouge_l": 68.82,
+        "bertscore_p": 84.41,
+        "bertscore_r": 82.62,
+        "bertscore_f1": 83.44,
+        "bertscore_f1_raw": 0.834406
+      }
+    }
+  },
+  "vlong_ge19": {
+    "label": "≥19 词",
+    "count": 78,
+    "mean_src_words": 21.88,
+    "models": {
+      "m1_vanilla_gru": {
+        "bleu1": 40.75,
+        "bleu2": 23.94,
+        "bleu4": 10.02,
+        "sacrebleu": 10.01,
+        "rouge_l": 34.73,
+        "bertscore_p": 64.04,
+        "bertscore_r": 64.15,
+        "bertscore_f1": 64.01,
+        "bertscore_f1_raw": 0.640143
+      },
+      "m1b_vanilla_lstm": {
+        "bleu1": 31.51,
+        "bleu2": 16.14,
+        "bleu4": 5.35,
+        "sacrebleu": 5.34,
+        "rouge_l": 25.43,
+        "bertscore_p": 57.57,
+        "bertscore_r": 59.23,
+        "bertscore_f1": 58.31,
+        "bertscore_f1_raw": 0.583102
+      },
+      "m2_attn_gru": {
+        "bleu1": 59.21,
+        "bleu2": 44.27,
+        "bleu4": 26.62,
+        "sacrebleu": 26.37,
+        "rouge_l": 57.69,
+        "bertscore_p": 72.92,
+        "bertscore_r": 74.14,
+        "bertscore_f1": 73.46,
+        "bertscore_f1_raw": 0.734596
+      },
+      "m3_transformer_postln": {
+        "bleu1": 58.16,
+        "bleu2": 43.48,
+        "bleu4": 25.8,
+        "sacrebleu": 25.56,
+        "rouge_l": 55.65,
+        "bertscore_p": 73.58,
+        "bertscore_r": 73.16,
+        "bertscore_f1": 73.26,
+        "bertscore_f1_raw": 0.732575
+      },
+      "t2_transformer_modern": {
+        "bleu1": 60.05,
+        "bleu2": 46.6,
+        "bleu4": 29.87,
+        "sacrebleu": 29.6,
+        "rouge_l": 58.74,
+        "bertscore_p": 76.01,
+        "bertscore_r": 75.43,
+        "bertscore_f1": 75.63,
+        "bertscore_f1_raw": 0.756318
+      },
+      "t2_transformer_modern_beam4": {
+        "bleu1": 57.15,
+        "bleu2": 45.35,
+        "bleu4": 29.79,
+        "sacrebleu": 29.47,
+        "rouge_l": 60.21,
+        "bertscore_p": 80.73,
+        "bertscore_r": 76.54,
+        "bertscore_f1": 78.47,
+        "bertscore_f1_raw": 0.784694
+      }
+    }
+  }
+}
